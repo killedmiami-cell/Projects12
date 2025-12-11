@@ -1,0 +1,52 @@
+header{
+    height: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* font-size: 16px; */
+    /* padding: 0 50px; */
+    /* background: #030101dd; */
+    /* margin: 0px; */
+    background-color: black;
+
+}
+.logo{
+    width: 300px;
+}
+.header button{
+    width: 70px;
+    height: 40px;
+    background-color: crimson;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    color: #FFC857;
+    
+
+}
+.button1{
+    width: 350px;
+    gap: -12px;
+    display: flex;
+    justify-content: space-around;
+    position: relative;
+    
+}
+.button.api{
+    background: none;
+}
+button.api:hover{
+    background-color: crimson;
+}
+input.searchi{
+    background-color: white;
+    border-radius: 10px;
+    width: 130px;
+    padding: 10px;
+    color: black;
+    font-size: 15px;
+   
+}
+h1{
+    text-align: center;
+}
